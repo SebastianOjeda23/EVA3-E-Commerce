@@ -1,0 +1,5 @@
+Prototipo Sabores de Atacama (academico)
+1. Abrir la carpeta en VS Code
+2. Instalar la extension Live Server y hacer clic en "Go Live" sobre index.html
+3. Para publicar: arrastrar la carpeta a https://app.netlify.com/drop
+Prueba: agrega productos, usa el cupon BIENVENIDA y completa el checkout.
